@@ -1,0 +1,21 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data
+*.csv
+*.json
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*api_key*
